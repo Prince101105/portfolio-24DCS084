@@ -1,0 +1,62 @@
+.portfolio {
+  max-width: 760px;
+  margin: 48px auto;
+  padding: 0 20px;
+}
+
+.header,
+.section,
+.footer {
+  padding: 28px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.header {
+  color: white;
+}
+
+.header h1 {
+  margin: 0 0 8px;
+  color: white;
+}
+
+.header p,
+.footer p {
+  margin: 0;
+}
+
+.section,
+.footer {
+  background: white;
+  border: 1px solid #dbeafe;
+}
+
+.section h2 {
+  margin-top: 0;
+  color: #1e3a8a;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skills-list li {
+  background: #dbeafe;
+  color: #1e3a8a;
+  padding: 8px 14px;
+  border-radius: 999px;
+}
+
+.footer {
+  text-align: center;
+}
+
+.footer a {
+  color: #2563eb;
+}
